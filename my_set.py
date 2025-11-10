@@ -1,0 +1,10 @@
+technoblade = {1, 2, 3, 4, 3, 2}
+print(technoblade)
+tech = set([1, 3, 2, 1, 4, 3, 53, 2])
+print(tech)
+item = tech.pop()
+print(tech)
+tech. add(item)
+print(tech)
+tech.add(21)
+print(tech)
